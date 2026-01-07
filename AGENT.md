@@ -1,0 +1,1 @@
+# FunnelGenius JcentrIQ Agent Guidelines Assistant
